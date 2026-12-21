@@ -3,13 +3,15 @@ id: oph-dimmer-runs
 title: Where the dimmers run
 type: reference
 status: public
-parent: ogunquit-playhouse
-order: 20
 source: Field survey, July 2024
 revised: 2026-08
 summary: >-
   The field survey: what each circuit is currently on, walked and recorded in
   July 2024, as against what the rack schedule says it should be.
+binder:
+  - binder-oph
+related:
+  - oph-circuits
 data:
   survey:
     file: where-dimmers-run.tsv
@@ -36,7 +38,3 @@ information; the same cell tidied into a confident value is a trap for whoever
 reads it next.
 
 !!! data "survey"
-
-## Related
-
-- [Circuits and dimmers](@oph-circuits), the schedule this was checked against
