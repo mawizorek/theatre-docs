@@ -1,0 +1,247 @@
+{
+  "site": "theatre",
+  "base_url": "https://mawizorek.github.io/theatre-docs/",
+  "built": "2026-12-21T21:27:46Z",
+  "engine": "0.1.0",
+  "totals": {
+    "pages": 10,
+    "edges": 15,
+    "broken": 0,
+    "no_inbound": 2
+  },
+  "no_inbound": [
+    "home",
+    "venues"
+  ],
+  "broken": [],
+  "pages": {
+    "home": {
+      "title": "Theatre Notes",
+      "url": "./",
+      "type": "page",
+      "references": [
+        {
+          "token": "ogunquit-playhouse",
+          "kind": "page",
+          "target": "ogunquit-playhouse",
+          "resolved": true,
+          "count": 1
+        },
+        {
+          "token": "paper-tech",
+          "kind": "page",
+          "target": "paper-tech",
+          "resolved": true,
+          "count": 1
+        }
+      ],
+      "referenced_by": [],
+      "inbound": 0,
+      "outbound": 2
+    },
+    "ogunquit-playhouse": {
+      "title": "Ogunquit Playhouse",
+      "url": "venues/ogunquit-playhouse/",
+      "type": "venue",
+      "references": [
+        {
+          "token": "oph-circuits",
+          "kind": "page",
+          "target": "oph-circuits",
+          "resolved": true,
+          "count": 1
+        },
+        {
+          "token": "oph-dimmer-runs",
+          "kind": "page",
+          "target": "oph-dimmer-runs",
+          "resolved": true,
+          "count": 1
+        }
+      ],
+      "referenced_by": [
+        "home",
+        "venues"
+      ],
+      "inbound": 2,
+      "outbound": 2
+    },
+    "oph-circuits": {
+      "title": "Circuits and dimmers",
+      "url": "venues/ogunquit-playhouse/electrics/lighting/circuits-and-dimmers/",
+      "type": "reference",
+      "references": [
+        {
+          "token": "oph-dimmer-runs",
+          "kind": "page",
+          "target": "oph-dimmer-runs",
+          "resolved": true,
+          "count": 1
+        }
+      ],
+      "referenced_by": [
+        "ogunquit-playhouse",
+        "oph-dimmer-runs"
+      ],
+      "inbound": 2,
+      "outbound": 1
+    },
+    "oph-dimmer-runs": {
+      "title": "Where the dimmers run",
+      "url": "venues/ogunquit-playhouse/electrics/lighting/where-dimmers-run/",
+      "type": "reference",
+      "references": [
+        {
+          "token": "oph-circuits",
+          "kind": "page",
+          "target": "oph-circuits",
+          "resolved": true,
+          "count": 2
+        }
+      ],
+      "referenced_by": [
+        "ogunquit-playhouse",
+        "oph-circuits"
+      ],
+      "inbound": 2,
+      "outbound": 1
+    },
+    "paper-tech": {
+      "title": "Paper tech",
+      "url": "practice/paper-tech/",
+      "type": "procedure",
+      "references": [],
+      "referenced_by": [
+        "home"
+      ],
+      "inbound": 1,
+      "outbound": 0
+    },
+    "venues": {
+      "title": "Venues",
+      "url": "venues/",
+      "type": "index",
+      "references": [
+        {
+          "token": "ogunquit-playhouse",
+          "kind": "page",
+          "target": "ogunquit-playhouse",
+          "resolved": true,
+          "count": 1
+        }
+      ],
+      "referenced_by": [],
+      "inbound": 0,
+      "outbound": 1
+    },
+    "vwx-file-setup": {
+      "title": "How our Vectorworks files are set up",
+      "url": "reference/vectorworks/",
+      "type": "standard",
+      "references": [
+        {
+          "token": "vwx-getting-data-out",
+          "kind": "page",
+          "target": "vwx-getting-data-out",
+          "resolved": true,
+          "count": 2
+        },
+        {
+          "token": "vwx-resources-and-symbols",
+          "kind": "page",
+          "target": "vwx-resources-and-symbols",
+          "resolved": true,
+          "count": 3
+        },
+        {
+          "token": "vwx-sheets-and-drawing-sets",
+          "kind": "page",
+          "target": "vwx-sheets-and-drawing-sets",
+          "resolved": true,
+          "count": 3
+        }
+      ],
+      "referenced_by": [
+        "vwx-getting-data-out",
+        "vwx-resources-and-symbols",
+        "vwx-sheets-and-drawing-sets"
+      ],
+      "inbound": 3,
+      "outbound": 3
+    },
+    "vwx-getting-data-out": {
+      "title": "Getting data out of a Vectorworks file",
+      "url": "reference/vectorworks/getting-data-out/",
+      "type": "reference",
+      "references": [
+        {
+          "token": "vwx-file-setup",
+          "kind": "page",
+          "target": "vwx-file-setup",
+          "resolved": true,
+          "count": 1
+        },
+        {
+          "token": "vwx-resources-and-symbols",
+          "kind": "page",
+          "target": "vwx-resources-and-symbols",
+          "resolved": true,
+          "count": 1
+        }
+      ],
+      "referenced_by": [
+        "vwx-file-setup",
+        "vwx-resources-and-symbols"
+      ],
+      "inbound": 2,
+      "outbound": 2
+    },
+    "vwx-resources-and-symbols": {
+      "title": "Resources and symbols",
+      "url": "reference/vectorworks/resources-and-symbols/",
+      "type": "reference",
+      "references": [
+        {
+          "token": "vwx-file-setup",
+          "kind": "page",
+          "target": "vwx-file-setup",
+          "resolved": true,
+          "count": 2
+        },
+        {
+          "token": "vwx-getting-data-out",
+          "kind": "page",
+          "target": "vwx-getting-data-out",
+          "resolved": true,
+          "count": 2
+        }
+      ],
+      "referenced_by": [
+        "vwx-file-setup",
+        "vwx-getting-data-out"
+      ],
+      "inbound": 2,
+      "outbound": 2
+    },
+    "vwx-sheets-and-drawing-sets": {
+      "title": "Sheets and drawing sets",
+      "url": "reference/vectorworks/sheets-and-drawing-sets/",
+      "type": "reference",
+      "references": [
+        {
+          "token": "vwx-file-setup",
+          "kind": "page",
+          "target": "vwx-file-setup",
+          "resolved": true,
+          "count": 1
+        }
+      ],
+      "referenced_by": [
+        "vwx-file-setup"
+      ],
+      "inbound": 1,
+      "outbound": 1
+    }
+  },
+  "unidentified_sources": {}
+}

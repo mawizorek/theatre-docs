@@ -1,0 +1,179 @@
+{
+ "binders": [
+  {
+   "id": "binder-drafting-previs",
+   "title": "Drafting and Previsualization",
+   "kind": "binder",
+   "pages": [
+    {
+     "section": "Vectorworks",
+     "subtitle": ""
+    },
+    {
+     "loc": "reference/vectorworks/",
+     "title": "How our Vectorworks files are set up"
+    },
+    {
+     "loc": "reference/vectorworks/resources-and-symbols/",
+     "title": "Resources and symbols"
+    },
+    {
+     "loc": "reference/vectorworks/sheets-and-drawing-sets/",
+     "title": "Sheets and drawing sets"
+    },
+    {
+     "loc": "reference/vectorworks/getting-data-out/",
+     "title": "Getting data out of a Vectorworks file"
+    }
+   ]
+  },
+  {
+   "id": "binder-root",
+   "title": "Home",
+   "kind": "binder",
+   "pages": [
+    {
+     "loc": "./",
+     "title": "Theatre Notes"
+    },
+    {
+     "section": "Practice",
+     "subtitle": "General theatre procedures that apply in any building."
+    },
+    {
+     "loc": "practice/paper-tech/",
+     "title": "Paper tech"
+    },
+    {
+     "section": "Drafting and Previsualization",
+     "subtitle": "Vectorworks file discipline and the path from venue model to rendered previs."
+    },
+    {
+     "section": "Vectorworks",
+     "subtitle": ""
+    },
+    {
+     "loc": "reference/vectorworks/",
+     "title": "How our Vectorworks files are set up"
+    },
+    {
+     "loc": "reference/vectorworks/resources-and-symbols/",
+     "title": "Resources and symbols"
+    },
+    {
+     "loc": "reference/vectorworks/sheets-and-drawing-sets/",
+     "title": "Sheets and drawing sets"
+    },
+    {
+     "loc": "reference/vectorworks/getting-data-out/",
+     "title": "Getting data out of a Vectorworks file"
+    },
+    {
+     "section": "Venues",
+     "subtitle": "Records of specific buildings."
+    },
+    {
+     "loc": "venues/",
+     "title": "Venues"
+    },
+    {
+     "section": "Ogunquit Playhouse",
+     "subtitle": "Ogunquit Playhouse venue records."
+    },
+    {
+     "loc": "venues/ogunquit-playhouse/",
+     "title": "Ogunquit Playhouse"
+    },
+    {
+     "section": "Electrics",
+     "subtitle": ""
+    },
+    {
+     "loc": "venues/ogunquit-playhouse/electrics/lighting/circuits-and-dimmers/",
+     "title": "Circuits and dimmers"
+    },
+    {
+     "loc": "venues/ogunquit-playhouse/electrics/lighting/where-dimmers-run/",
+     "title": "Where the dimmers run"
+    }
+   ]
+  },
+  {
+   "id": "binder-oph",
+   "title": "Ogunquit Playhouse",
+   "kind": "binder",
+   "pages": [
+    {
+     "loc": "venues/ogunquit-playhouse/",
+     "title": "Ogunquit Playhouse"
+    },
+    {
+     "section": "Electrics",
+     "subtitle": ""
+    },
+    {
+     "loc": "venues/ogunquit-playhouse/electrics/lighting/circuits-and-dimmers/",
+     "title": "Circuits and dimmers"
+    },
+    {
+     "loc": "venues/ogunquit-playhouse/electrics/lighting/where-dimmers-run/",
+     "title": "Where the dimmers run"
+    }
+   ]
+  },
+  {
+   "id": "binder-practice",
+   "title": "Practice",
+   "kind": "binder",
+   "pages": [
+    {
+     "loc": "practice/paper-tech/",
+     "title": "Paper tech"
+    }
+   ]
+  },
+  {
+   "id": "binder-venues",
+   "title": "Venues",
+   "kind": "binder",
+   "pages": [
+    {
+     "loc": "venues/",
+     "title": "Venues"
+    },
+    {
+     "section": "Ogunquit Playhouse",
+     "subtitle": "Ogunquit Playhouse venue records."
+    },
+    {
+     "loc": "venues/ogunquit-playhouse/",
+     "title": "Ogunquit Playhouse"
+    },
+    {
+     "section": "Electrics",
+     "subtitle": ""
+    },
+    {
+     "loc": "venues/ogunquit-playhouse/electrics/lighting/circuits-and-dimmers/",
+     "title": "Circuits and dimmers"
+    },
+    {
+     "loc": "venues/ogunquit-playhouse/electrics/lighting/where-dimmers-run/",
+     "title": "Where the dimmers run"
+    }
+   ]
+  }
+ ],
+ "ids": {
+  "./": "home",
+  "practice/paper-tech/": "paper-tech",
+  "reference/vectorworks/": "vwx-file-setup",
+  "reference/vectorworks/getting-data-out/": "vwx-getting-data-out",
+  "reference/vectorworks/resources-and-symbols/": "vwx-resources-and-symbols",
+  "reference/vectorworks/sheets-and-drawing-sets/": "vwx-sheets-and-drawing-sets",
+  "venues/": "venues",
+  "venues/ogunquit-playhouse/": "ogunquit-playhouse",
+  "venues/ogunquit-playhouse/electrics/lighting/circuits-and-dimmers/": "oph-circuits",
+  "venues/ogunquit-playhouse/electrics/lighting/where-dimmers-run/": "oph-dimmer-runs"
+ }
+}

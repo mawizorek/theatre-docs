@@ -2,51 +2,119 @@
   "site": "theatre",
   "name": "Theatre Notes",
   "base_url": "https://mawizorek.github.io/theatre-docs/",
-  "built": "2026-08-04T21:00:28Z",
+  "built": "2026-12-21T21:27:46Z",
   "engine": "0.1.0",
-  "engine_ref": "b7fb7bc01070985f9d52315f64d0d6d70c807e5a",
+  "engine_ref": "b402c8b971e2796234f371da192176ae24473689",
   "pages": [
     {
       "id": "home",
       "type": "page",
       "title": "Theatre Notes",
       "url": "./",
-      "status": "public"
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-08-03T13:37:52-04:00",
+      "updated": "2026-12-21T15:30:00-05:00"
     },
     {
       "id": "ogunquit-playhouse",
       "type": "venue",
       "title": "Ogunquit Playhouse",
       "url": "venues/ogunquit-playhouse/",
-      "status": "public"
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-08-03T13:54:43-04:00",
+      "updated": "2026-12-21T15:30:00-05:00"
     },
     {
       "id": "oph-circuits",
       "type": "reference",
       "title": "Circuits and dimmers",
       "url": "venues/ogunquit-playhouse/electrics/lighting/circuits-and-dimmers/",
-      "status": "public"
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-08-03T13:54:43-04:00",
+      "updated": "2026-12-21T15:30:00-05:00"
     },
     {
       "id": "oph-dimmer-runs",
       "type": "reference",
       "title": "Where the dimmers run",
       "url": "venues/ogunquit-playhouse/electrics/lighting/where-dimmers-run/",
-      "status": "public"
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-08-03T13:54:43-04:00",
+      "updated": "2026-12-21T15:30:00-05:00"
     },
     {
       "id": "paper-tech",
       "type": "procedure",
       "title": "Paper tech",
       "url": "practice/paper-tech/",
-      "status": "public"
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-08-03T13:37:52-04:00",
+      "updated": "2026-12-21T15:30:00-05:00"
     },
     {
       "id": "venues",
       "type": "index",
-      "title": "venues",
+      "title": "Venues",
       "url": "venues/",
-      "status": "public"
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-08-03T23:45:24-04:00",
+      "updated": "2026-12-21T15:30:00-05:00"
+    },
+    {
+      "id": "vwx-file-setup",
+      "type": "standard",
+      "title": "How our Vectorworks files are set up",
+      "url": "reference/vectorworks/",
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-12-21T15:50:38-05:00",
+      "updated": "2026-12-21T15:50:38-05:00"
+    },
+    {
+      "id": "vwx-getting-data-out",
+      "type": "reference",
+      "title": "Getting data out of a Vectorworks file",
+      "url": "reference/vectorworks/getting-data-out/",
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-12-21T15:50:38-05:00",
+      "updated": "2026-12-21T15:50:38-05:00"
+    },
+    {
+      "id": "vwx-resources-and-symbols",
+      "type": "reference",
+      "title": "Resources and symbols",
+      "url": "reference/vectorworks/resources-and-symbols/",
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-12-21T15:50:38-05:00",
+      "updated": "2026-12-21T15:50:38-05:00"
+    },
+    {
+      "id": "vwx-sheets-and-drawing-sets",
+      "type": "reference",
+      "title": "Sheets and drawing sets",
+      "url": "reference/vectorworks/sheets-and-drawing-sets/",
+      "status": "public",
+      "gloss": null,
+      "print_gloss": null,
+      "created": "2026-12-21T15:50:38-05:00",
+      "updated": "2026-12-21T15:50:38-05:00"
     }
   ]
 }
