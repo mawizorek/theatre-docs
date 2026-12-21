@@ -1,10 +1,14 @@
 ---
 id: venues
-title: venues
+title: Venues
 type: index
 status: public
-order: 01
-revised: 2026-08
+summary: Records of specific buildings.
+binder:
+  - binder-venues
+revised: 2026-12
 ---
 
 # Venues
+
+- [Ogunquit Playhouse](@ogunquit-playhouse): electrics
