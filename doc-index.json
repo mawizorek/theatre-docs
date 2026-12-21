@@ -2,9 +2,9 @@
   "site": "theatre",
   "name": "Theatre Notes",
   "base_url": "https://mawizorek.github.io/theatre-docs/",
-  "built": "2026-12-21T21:31:17Z",
+  "built": "2026-12-21T21:32:03Z",
   "engine": "0.1.0",
-  "engine_ref": "1d5b12e4b9e601e566f8ecdc4b8fe286c29f1288",
+  "engine_ref": "a4e7d8d1e2206eacafcd54d245ffb3eedb9d76f6",
   "pages": [
     {
       "id": "home",
